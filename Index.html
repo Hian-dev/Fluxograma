@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fluxograma Técnico por Competência</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+<header>
+    <h1>Fluxograma de Vendas - Técnico por Competência</h1>
+</header>
+
+<div class="container">
+
+    <aside class="fluxograma">
+
+        <button class="etapa" onclick="abrirEtapa('contato')">
+            1. Primeiro Contato
+        </button>
+
+        <button class="etapa" onclick="abrirEtapa('experiencia')">
+            2. Descobrir Experiência
+        </button>
+
+        <button class="etapa" onclick="abrirEtapa('apresentacao')">
+            3. Técnico por Competência
+        </button>
+
+        <button class="etapa" onclick="abrirEtapa('interesse')">
+            4. Interesse
+        </button>
+
+        <button class="etapa" onclick="abrirEtapa('oferta')">
+            5. Oferta
+        </button>
+
+        <button class="etapa" onclick="abrirEtapa('objecoes')">
+            6. Objeções
+        </button>
+
+        <button class="etapa" onclick="abrirEtapa('fechamento')">
+            7. Fechamento
+        </button>
+
+        <button class="etapa" onclick="abrirEtapa('recuperacao')">
+            8. Recuperação Lead
+        </button>
+
+    </aside>
+
+    <main>
+
+        <h2 id="tituloEtapa">
+            Selecione uma etapa
+        </h2>
+
+        <div id="mensagens"></div>
+
+        <div class="novaMensagem">
+
+            <textarea
+                id="novaMensagem"
+                placeholder="Adicionar nova mensagem..."
+            ></textarea>
+
+            <button onclick="adicionarMensagem()">
+                Salvar Mensagem
+            </button>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="Index.js"></script>
+
+</body>
+</html>
